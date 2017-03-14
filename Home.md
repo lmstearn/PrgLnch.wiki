@@ -1,8 +1,8 @@
-##Welcome to the PrgLnch Wiki!
+## Welcome to the PrgLnch Wiki!
 
-Project created with AutoHotkey launches programs according to resolution, monitors, and more.
+Project created with [AutoHotkey](https://autohotkey.com/) launches programs according to resolution, monitors, and more.
 
-What does it do?
+# In particular:
  
 > Recommended for older games (or programs) having limited in-game resolutions,
 > or those games or utilities best run in Batch on multi monitor configurations.
