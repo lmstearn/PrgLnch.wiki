@@ -14,11 +14,14 @@ Project created with [AutoHotkey](https://autohotkey.com/) launches programs acc
  
 Features:
 * Selectable Resolution for Prg
-* Support for a collection of Prgs using ini file
+* Batch Processing of Prgs
+* Prg Info Stored in _ini_ File
 * Support for Prg on Multiple Displays
-* Http Download to update Prg
-* Optional LAA patch which can be applied to Prg
-* Bunch of Delectable Oddities available to Prg of Limited Perceivable Use
+* Http Download to Update Prg
+* Optional LAA Patch which can be Applied to Prg
+* An Additional Serving of Delectable Oddities Available to Prg of Limited Perceivable Use
+
+Accompanied by a bunch of explanatory ramblings wrapped up in a contextual help file. 
 
 Requirements: Windows- (Mostly)
 
