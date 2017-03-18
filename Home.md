@@ -26,5 +26,9 @@ Accompanied by a bunch of explanatory ramblings wrapped up in a contextual help 
 Requirements: Windows- (Mostly)
 
 Status: Release.
- 
+1.1 Update:
+* Fix Prg removal while active in both test and batch modes
+* Fixed launch splash not showing when Status_doubleclick
+* Fixed no updates on active on select a new preset
+
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
