@@ -30,5 +30,7 @@ Status: Release.
 * Fix Prg removal while active in both test and batch modes
 * Fixed launch splash not showing when Status_doubleclick
 * Fixed no updates on active on select a new preset
+* Disabled Buttons during launch
+* Improved Prg Cancel Routines
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
