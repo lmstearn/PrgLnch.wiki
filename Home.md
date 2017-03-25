@@ -43,5 +43,5 @@ Status: Release.
 
 ## Note:
 To continue to use a 1.0 or 1.1 ini file, add these lines just before the Resmode entry in [General]:
-    LoseGuiChangeResWrn= 
-    PrgAlreadyLaunchedMsg= 
+      LoseGuiChangeResWrn= 
+      PrgAlreadyLaunchedMsg= 
