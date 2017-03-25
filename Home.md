@@ -32,5 +32,16 @@ Status: Release.
 * Fixed no updates on active on select a new preset
 * Disabled Buttons during launch
 * Improved Prg Cancel Routines
+1.2:
+* Pictorial Aids added to Help: Getting Started
+* Fixed Prgs not running in additional monitors
+* Enhanced, repaired and refactored multi-monitor functionality
+* Extra Ini file settings
+* Repaired the Prg cleanup routine
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
+
+## Note:
+To continue to use a 1.0 or 1.1 ini file, add these lines just before the Resmode entry in [General]:
+    LoseGuiChangeResWrn= 
+    PrgAlreadyLaunchedMsg= 
