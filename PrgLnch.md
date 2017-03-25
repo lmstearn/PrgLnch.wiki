@@ -1,0 +1,36 @@
+## Welcome to the PrgLnch Wiki!
+
+Project created with [AutoHotkey](https://autohotkey.com/) launches programs according to resolution, monitors, and more.
+
+# In particular:
+ 
+> Recommended for older games (or programs) having limited in-game resolutions,
+> or those games or utilities best run in Batch on multi monitor configurations.
+> For those with rapidly devolving vowels, this program endeavours to bring
+> a special consonance between the Prg of execution and the operating host
+> channeled by an aura of immaculate Lnch!
+> Could there be some kind of karma permeating through the outer shell of Prg already?... :coffee:
+
+ 
+Features:
+* Selectable Resolution for Prg
+* Batch Processing of Prgs
+* Prg Info Stored in _ini_ File
+* Support for Prg on Multiple Displays
+* Http Download to Update Prg
+* Optional LAA Patch which can be Applied to Prg
+* An Additional Serving of Delectable Oddities Available to Prg of Limited Perceivable Use
+
+Accompanied by a bunch of explanatory ramblings wrapped up in a contextual help file. 
+
+Requirements: Windows- (Mostly)
+
+Status: Release.
+1.1 Update:
+* Fix Prg removal while active in both test and batch modes
+* Fixed launch splash not showing when Status_doubleclick
+* Fixed no updates on active on select a new preset
+* Disabled Buttons during launch
+* Improved Prg Cancel Routines
+
+### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
