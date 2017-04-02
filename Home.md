@@ -37,12 +37,7 @@ Status: Release.
 * Fixed Prgs not running in additional monitors
 * Enhanced, repaired and refactored multi-monitor functionality
 * Extra Ini file settings
-* Repaired the Prg cleanup routine
+* Repaired the timers & Prg cleanup routine
+* Improved Res changes switching from PrgLnch to Prgs
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
-
-## Note:
-To continue to use a 1.0 or 1.1 ini file, add these lines just before the Resmode entry in [General]:
-
-	LoseGuiChangeResWrn= 
-	PrgAlreadyLaunchedMsg= 
