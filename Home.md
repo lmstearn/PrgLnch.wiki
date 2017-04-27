@@ -39,5 +39,13 @@ Status: Release.
 * Extra Ini file settings
 * Repaired the timers & Prg cleanup routine
 * Improved Res changes switching from PrgLnch to Prgs
+1.2.1
+Help file enhancements
+1.2.2
+Fixed clipped Properties Screen
+Fixed unused monitor slots 0
+Fixed All Compatible Res modes
+Click Monitor for Tooltip info
+
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
