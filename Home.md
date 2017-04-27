@@ -26,26 +26,26 @@ Accompanied by a bunch of explanatory ramblings wrapped up in a contextual help 
 Requirements: Windows- (Mostly)
 
 Status: Release.
-1.1 Update:
+* 1.1 Update:
 * Fix Prg removal while active in both test and batch modes
 * Fixed launch splash not showing when Status_doubleclick
 * Fixed no updates on active on select a new preset
 * Disabled Buttons during launch
 * Improved Prg Cancel Routines
-1.2:
+* 1.2:
 * Pictorial Aids added to Help: Getting Started
 * Fixed Prgs not running in additional monitors
 * Enhanced, repaired and refactored multi-monitor functionality
 * Extra Ini file settings
 * Repaired the timers & Prg cleanup routine
 * Improved Res changes switching from PrgLnch to Prgs
-1.2.1
-Help file enhancements
-1.2.2
-Fixed clipped Properties Screen
-Fixed unused monitor slots 0
-Fixed All Compatible Res modes
-Click Monitor for Tooltip info
+* 1.2.1
+* Help file enhancements
+* 1.2.2
+* Fixed clipped Properties Screen
+* Fixed unused monitor slots 0
+* Fixed All Compatible Res modes
+* Click Monitor for Tooltip info
 
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
