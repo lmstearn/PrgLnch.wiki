@@ -46,6 +46,8 @@ Status: Release.
 * Fixed unused monitor slots 0
 * Fixed All Compatible Res modes
 * Click Monitor for Tooltip info
-
+* 1.2.3
+* Fixed Make Shortcut check for Prgs 10-12
+* Fixed Wrong Working directory in Lnch
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
