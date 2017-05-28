@@ -49,5 +49,7 @@ Status: Release.
 * 1.2.3
 * Fixed Make Shortcut check for Prgs 10-12
 * Fixed Wrong Working directory in Lnch
+* 1.2.4
+* Fixed Shortcuts once more
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
