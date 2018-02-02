@@ -51,5 +51,18 @@ Status: Release.
 * Fixed Wrong Working directory in Lnch
 * 1.2.4
 * Fixed Shortcuts once more
+* 1.2.5 (Beta)
+* Fix WorkingDir_BackTo:
+* Kill Props on GoConfig
+* 1.3.0
+* Fixed CmdLine active on lnk
+* Fixed Presets Deletion
+* Fixed help context not firing in Opt
+* Fixed wrong PrgChoice Prompt
+* Fixed Preset Names
+* Overhauled Update URL
+* Extended Help topics
+* Bug Fixes
+* Del hotkey: Feature or ...?
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
