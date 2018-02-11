@@ -64,5 +64,10 @@ Status: Release.
 * Extended Help topics
 * Bug Fixes
 * Del hotkey: Feature or ...?
+* 1.3.1
+* Versioning overhaul
+* Corrected PrgCanBeShortct
+* Fixed wrong Splash Image install
+* Check URL types
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
