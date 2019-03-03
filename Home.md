@@ -72,6 +72,7 @@ Status: Release.
 * 1.3.2
 * Fixed issues with Preset clicks
 * Reverted a previous edits around FrontendInit 
-* New variable for MakeLong
+* Re-organized & renamed temp variables
+* Refresh PrglnchOpt on activate
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
