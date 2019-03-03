@@ -74,5 +74,6 @@ Status: Release.
 * Reverted a previous edits around FrontendInit 
 * Re-organized & renamed temp variables
 * Refresh PrglnchOpt on activate
+* Resolved remaining PrgCanBeShortct issues
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
