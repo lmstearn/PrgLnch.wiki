@@ -75,5 +75,17 @@ Status: Release.
 * Re-organized & renamed temp variables
 * Refresh PrglnchOpt on activate
 * Resolved remaining PrgCanBeShortct issues
+* 2.0
+* Removed bad variable assignments.
+* Upgrade old ini files.
+* Restart Admin on access error.
+* Re-integration of Resolve Shortcuts.
+* Handles Windows associations.
+* Min-Normal-Max Window launched Prgs.
+* Detect running Prgs on PrgLnch init.
+* Introducing Lnch Pad Slots.
+* GUI can be run from any monitor attached to desktop.
+* Batch Presets with Active Prgs can be removed.
+* Code & Help files through the rinser.
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
