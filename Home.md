@@ -87,5 +87,17 @@ Status: Release.
 * GUI can be run from any monitor attached to desktop.
 * Batch Presets with Active Prgs can be removed.
 * Code & Help files through the rinser.
+* 2.1
+* Fixed selected Prgs in Batch Prg list.
+* Fixed cursor location on Prg cancel.
+* Fixed Properties & Splash postions on non-default monitor.
+* Match Batched Prgs on init detect.
+* Fixed certain Prgs not showing active on Preset select.
+* "List all compatible" selections disabled.
+* Fixed Lnch Pad Slots not loading.
+* Fixed various restart issues.
+* Revisited text input validation.
+* Added support for UNC paths.
+* Revamped Borderless.
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
