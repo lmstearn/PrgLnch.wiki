@@ -99,5 +99,35 @@ Status: Release.
 * Revisited text input validation.
 * Added support for UNC paths.
 * Revamped Borderless.
+* 2.2
+* Support for drag in files to Options.
+* Gui layout revision for main form.
+* New LnchPad Setup for game mods.
+* Initialisation of single DOSBox game.
+* Fixed cursor repositioning post multi-monitor batch run.
+* Test run Prg resolution fixed on startup.
+* Unsupported resolutions in ini addressed.
+* Fixed file clean up on exit.
+* Fixed write to no-existent ini file.
+* Screensaver as resolved "-config" verb.
+* Fixed Ctrl-Alt-P repositioning.
+* Close Props in Ctrl-Alt-P reposition.
+* CTRL-Z retrieval in edit boxes.
+* Fixed monitor PID of active association.
+* Resize RH buttons.
+* Refactored Prg decomp.
+* Fixed LnchPad Slot list input issue.
+* Fixed SysWow64 redirection.
+* Fix Del key on IniSlots.
+* Fixed issues with Working Directory.
+* Fixed folder shortcuts in Properties.
+* Fixed folder shortcuts in test run.
+* Tooltip monitor info on Monitor Name click.
+* Fixed Del shortcut, "Resolve shortcut" revert to Nav.
+* Fixed Prg find file Error followed by version error.
+* New icon for PrgLnch.
+* Disable Change Res for Folder shortcuts % special lnks.
+* Plus a cast of unmentionable thousands.
+
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
