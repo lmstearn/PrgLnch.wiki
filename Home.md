@@ -126,7 +126,7 @@ Status: Release.
 * Fixed Del shortcut, "Resolve shortcut" revert to Nav.
 * Fixed Prg find file Error followed by version error.
 * New icon for PrgLnch.
-* Disable Change Res for Folder shortcuts & special lnks.
+* Disable Change Res for Folder shortcuts & special links.
 * Plus a cast of unmentionable thousands.
 
 
