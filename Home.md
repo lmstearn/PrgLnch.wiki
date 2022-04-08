@@ -129,5 +129,46 @@ Status: Release.
 * Disable Change Res for Folder shortcuts & special links.
 * Plus a cast of unmentionable thousands.
 
+* 2.3:
+* Updated monitor detection & default monitor label.
+* Extended command line parsing.Fixes for defPrgStrng.
+* CTRL-Z Undo toggles.
+* Drag'n Drop fix.
+* Dialog replacement with Task Dialog.
+* Fixed DoVersionErrorMessage.
+* SelIniChoicePath now property.
+* Fix RevertResLastPrgProc.
+* PrgChgResPrgOnClose integration.
+* TaskDialog Warning for ANSI build.
+* ANSI fix in ChangeRes.
+* Fixed KillPrg.
+* Fix incorrect default resolution.
+* Make regovar property.
+* Fix no detection of Prg on startup.
+* CopyToFromResdefaults for efficiency.
+* Fix PrgLnch realignment on user Prg close.
+* Decompile Executable Wrn in Ini file.
+* Reposition form after ChangeRes only.
+* CheckDefMissingMsg for monitor misconfig.
+* Add Verify Device Numbers gui for monitorOrder.
+* Added Missing Stock Resolutions gui.
+* Fix TaskDialog positioning.
+* Overhaul resolutions again.
+* Add Splashy: A SplashImage Replacement.
+* More resolution/multi monitor fixes.
+* Store embedded splash images.
+* All internal splash images fixed.
+* Extra code for one monitor rigs.
+* Finalized Splashy integration.
+* Fixed ChgResonclose & CopyToFromRes.
+* Fixed chm positions & StoreFetchPrgRes.
+* Fixed RunChm: first run.
+* ChkExistingProcess: non exec pathing.
+* WarnAlreadyRunning: clarified Power Plan info.
+* Fixed StoreFetchPrgRes.
+* Fixed Monitor Bad Status message.
+* Fixed DefResNoMatchRes.
+* Fixed superfluous calls to GetResInfo.
+* Plus a cast of unmentionable extras.
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
