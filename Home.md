@@ -169,6 +169,18 @@ Status: Release.
 * Fixed Monitor Bad Status message.
 * Fixed DefResNoMatchRes.
 * Fixed superfluous calls to GetResInfo.
+* Fixed unsupported monitors.
+* Var. checks & fixed LnchPad launch errors.
+* Fix oldRedirectionValue & CleanupPID.
+* Fixed launch splash error.
+* Fixed Borderless.
+* Fixed current/default resolution.
+* Fixed List all compatible.
+* Fixed FindStoredRes.
+* Introduced KeepFilesInDir for PrgLnch files.
+* Fixed fontDPI in LnchPad for oversize LB.
+* Fixed Physical_Monitor.
+* Implement PrgLnch.64Bit().
 * Plus a cast of unmentionable extras.
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
