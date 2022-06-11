@@ -181,6 +181,8 @@ Status: Release.
 * Fixed fontDPI in LnchPad for oversize LB.
 * Fixed Physical_Monitor.
 * Implement PrgLnch.64Bit().
+* Splashy 1.6
+* Various issues fixed in LnchPad
 * Plus a cast of unmentionable extras.
 
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
