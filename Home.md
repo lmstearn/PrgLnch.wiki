@@ -185,4 +185,9 @@ Status: Release.
 * Various issues fixed in LnchPad
 * Plus a cast of unmentionable extras.
 
+* 3.0:
+* Implement Active Window Properties.
+* Provision for TES utilities.
+* Plus a stable of apprehended instablities.
+
 ### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
