@@ -23,9 +23,25 @@ Features:
 
 Accompanied by a bunch of explanatory ramblings wrapped up in a contextual help file. 
 
-Requirements: Windows- (Mostly)
+Requirements: Windows- (XP and up that can run 64 bit code.)
 
-Status: Release.
+Status: 
+Late Beta Release.
+
+### Download: [Blob](https://github.com/lmstearn/PrgLnch/archive/refs/heads/master.zip) included in git.
+
+Handle downloaded file:
+(The signed PrgLnch code will not preclude a few Defender and SmartScreen warnings.
+Those can be changed or muted according to the option list selection atop the Apps & Features section in Windows Settings.)
+
+What to do?
+Check that additional monitors for use are connected to the desktop, (one working monitor is fine).
+Copy the file into a folder of choice, (if the package is zipped, extract exe) then launch PrgLnch. It creates an ini file if one is not present, else most extant ini files from 1.X are compatible.
+To get started with Bethesda game mods now, go to the NexusMods [Oblivion page](https://www.nexusmods.com/oblivion/mods/52541).
+Click Prg Config, and choose an empty slot on the top left to add or drag in desired program (Prg), checking options
+for the Prg such as resolution, options for resolution, priority, command line parameters and the rest.
+Use the button (question mark at top right of dialog) for context help, also refer to "Getting Started" section in Help.
+
 * 1.1 Update:
 * Fix Prg removal while active in both test and batch modes
 * Fixed launch splash not showing when Status_doubleclick
@@ -189,5 +205,3 @@ Status: Release.
 * Implement Active Window Properties.
 * Provision for TES utilities.
 * Plus a stable of apprehended instablities.
-
-### [Download](https://github.com/lmstearn/PrgLnch/archive/master.zip)!
