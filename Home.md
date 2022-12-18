@@ -205,3 +205,10 @@ Use the button (question mark at top right of dialog) for context help, also ref
 * Implement Active Window Properties.
 * Provision for TES utilities.
 * Plus a stable of apprehended instablities.
+
+* 3.1:
+* Correct hang on certain resolution sets
+* Remove unnecessary resolution mismatch dialogs.
+* Fix reading of Skyrim (SSE) registry install key.
+* Updated help file links to StearnVault.com.
+* Plus a tiny troupe of dishevelled oddities.
