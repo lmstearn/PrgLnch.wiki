@@ -1,3 +1,5 @@
+![PrgLnch Pic](https://www.autohotkey.com/boards/download/file.php?id=20537)
+
 ## Welcome to the PrgLnch Wiki!
 
 Project created with [AutoHotkey](https://autohotkey.com/) launches programs according to resolution, monitors, and more.
