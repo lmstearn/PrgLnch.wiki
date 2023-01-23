@@ -170,7 +170,7 @@ Use the button (question mark at top right of dialog) for context help, also ref
 * Added Missing Stock Resolutions gui.
 * Fix TaskDialog positioning.
 * Overhaul resolutions again.
-* Add [Splashy: A SplashImage Replacement](https://github.com/lmstearn/Splashy).
+* Add [Splashy: A SplashImage Replacement](https://github.com/lmstearn/Splashy/wiki).
 * More resolution/multi monitor fixes.
 * Store embedded splash images.
 * All internal splash images fixed.
